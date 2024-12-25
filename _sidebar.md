@@ -1,10 +1,10 @@
 ***Wiki***
 
-**Home**
+# [Home](https://github.com/trungthaoN/hang_man/wiki)
 * Introduction:
 * Challenges encounter:
 * Problems solved:
 
-**Features**
+# [Features](https://github.com/trungthaoN/hang_man/wiki/Features)
 * Current Features
 * Future Features
